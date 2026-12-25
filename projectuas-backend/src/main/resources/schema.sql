@@ -1,0 +1,13 @@
+CREATE TABLE IF NOT EXISTS pesanan (
+    id BIGINT AUTO_INCREMENT PRIMARY KEY,
+    nama_pelanggan VARCHAR(120) NOT NULL,
+    level_pedas INT NOT NULL DEFAULT 1,
+    topping VARCHAR(255),
+    jumlah INT NOT NULL DEFAULT 1,
+    metode_pengambilan VARCHAR(20) NOT NULL DEFAULT 'PICKUP',
+    total_harga DECIMAL(12, 2) NOT NULL DEFAULT 0.00,
+    voucher_didapat INT NOT NULL DEFAULT 0,
+    tukar_voucher BOOLEAN NOT NULL DEFAULT FALSE,
+    status VARCHAR(30) NOT NULL DEFAULT 'DITERIMA',
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
